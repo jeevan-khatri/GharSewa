@@ -31,15 +31,3 @@
 
 
 ---
-
-## ⚙️ Getting Started
-
-### 📦 Clone and Setup
-```bash
-git clone https://github.com/khatri344jeevan/GharSewa.git
-cd GharSewa
-composer install
-cp .env.example .env
-php artisan key:generate
-php artisan migrate
-php artisan serve
